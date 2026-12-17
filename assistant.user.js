@@ -1,9 +1,10 @@
 // ==UserScript==
 // @name         Mashq yordamchisi W
 // @namespace    https://ali06022026.github.io/1/
-// @version      4.0.0
+// @version      4.1.0
 // @description  Ruxsat etilgan mashq sahifasida W tugmasi orqali javobni tanlash
 // @match        https://ali06022026.github.io/1/mashq_test.html*
+// @match        file:///*/mashq_test.html*
 // @run-at       document-idle
 // @grant        none
 // @noframes
